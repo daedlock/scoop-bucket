@@ -1,17 +1,17 @@
 {
-    "version": "0.1.74",
+    "version": "0.1.75",
     "description": "Hyper fast email client for the modern human, written in Rust",
     "homepage": "https://hyperbox.email",
     "license": "GPL-3.0-or-later",
     "notes": "Hyperbox updates itself in its folder. 'scoop update hyperbox' also updates it.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/daedlock/hyperbox/releases/download/v0.1.74/Hyperbox-0.1.74-windows-x86_64-Portable.zip",
-            "hash": "b4702c0c4bac22883032803dcebb9fa6ffb1b0d2642cf2174f5e0a7730470cbe"
+            "url": "https://github.com/daedlock/hyperbox/releases/download/v0.1.75/Hyperbox-0.1.75-windows-x86_64-Portable.zip",
+            "hash": "5f6ff1cf79c8ad7105fd1a780414799ee0dc8ef066922698ff513977e067bd40"
         },
         "arm64": {
-            "url": "https://github.com/daedlock/hyperbox/releases/download/v0.1.74/Hyperbox-0.1.74-windows-arm64-Portable.zip",
-            "hash": "7e42071f36e29ab669fec30e23caedd341cd4c069de93abf8ba5cecf4d249d89"
+            "url": "https://github.com/daedlock/hyperbox/releases/download/v0.1.75/Hyperbox-0.1.75-windows-arm64-Portable.zip",
+            "hash": "068c12bdeb4551915be1895d163ccdd59a42de0474eaef9d98b8ffc7aa59899f"
         }
     },
     "bin": [["Hyperbox.exe", "hyperbox"]],
